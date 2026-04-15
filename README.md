@@ -1,3 +1,10 @@
 # Rami Tunisien
 
 Jeu de cartes Rami Tunisien implémenté en Next.js 14 + TypeScript.
+
+## Stack technique
+
+- Next.js 14 (App Router)
+- React 18
+- TypeScript en mode strict
+- Tailwind CSS pour le styling

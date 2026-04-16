@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+  body {
+    @apply bg-cafe-bg text-cafe-ivory antialiased font-body;
+    background-image:
+      radial-gradient(ellipse at top, rgba(200, 155, 74, 0.12), transparent 60%),
+      radial-gradient(ellipse at bottom, rgba(15, 76, 58, 0.18), transparent 70%),
+      linear-gradient(180deg, #1a0f08 0%, #0f0806 100%);
+    background-attachment: fixed;
+    --card-overlap: -38px;
+  }
+  @media (min-width: 768px) {
+    body {
+      --card-overlap: -28px;
+    }
+  }
+}
+
+@layer components {
+  .felt-surface {
+    background:
+      radial-gradient(
+        ellipse at center,
+        #15604a 0%,
+        #0f4c3a 35%,
+        #0a3527 75%
+      );
+    box-shadow:
+      inset 0 0 60px rgba(0, 0, 0, 0.7),
+      inset 0 0 20px rgba(0, 0, 0, 0.4),
+      0 12px 40px rgba(0, 0, 0, 0.6);
+    border: 2px solid rgba(200, 155, 74, 0.35);
+  }
+
+  .btn-brass {
+    @apply px-5 py-2 rounded-lg font-semibold text-cafe-bg;
+    background: linear-gradient(180deg, #e6c06a 0%, #c89b4a 50%, #8a6a2e 100%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 240, 200, 0.6),
+      0 4px 10px rgba(0, 0, 0, 0.45),
+      0 2px 0 #5c4418;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn-brass:hover {
+    transform: translateY(-1px);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 240, 200, 0.7),
+      0 6px 14px rgba(0, 0, 0, 0.55),
+      0 2px 0 #5c4418;
+  }
+  .btn-brass:active {
+    transform: translateY(1px);
+    box-shadow:
+      inset 0 2px 4px rgba(0, 0, 0, 0.35),
+      0 1px 0 #5c4418;
+  }
+  .btn-brass:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+@layer utilities {
+  .perspective-800 {
+    perspective: 800px;
+  }
+}

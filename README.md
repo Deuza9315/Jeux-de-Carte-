@@ -8,3 +8,12 @@ Jeu de cartes Rami Tunisien implémenté en Next.js 14 + TypeScript.
 - React 18
 - TypeScript en mode strict
 - Tailwind CSS pour le styling
+
+## Commandes
+
+```bash
+npm run dev        # Démarre le serveur de dev
+npm run build      # Build de production
+npm run typecheck  # Vérification des types
+npm run smoke      # Tests fumée
+```

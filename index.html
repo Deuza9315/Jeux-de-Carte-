@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rami Tunisien</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>Rami Tunisien 🇹🇳</h1>
+            <div id="turn-indicator">Tour de: <span id="current-player-name">Joueur 1</span></div>
+            <button id="rules-btn">Règles</button>
+        </header>
+
+        <div id="table-area" class="area">
+            <div class="deck-container">
+                <div id="draw-pile" class="card-pile">
+                    <div class="card-back"></div>
+                    <span class="label">Pioche</span>
+                </div>
+                <div id="discard-pile" class="card-pile">
+                    <div class="placeholder">Vide</div>
+                    <span class="label">Défausse</span>
+                </div>
+            </div>
+            
+            <div id="played-combinations">
+                <!-- Les combinaisons posées iront ici -->
+                <div class="combination-placeholder">Zone de dépôt des combinaisons</div>
+            </div>
+        </div>
+
+        <div id="player-area">
+            <div class="controls">
+                <button id="sort-rank-btn" class="action-btn">Trier par Valeur</button>
+                <button id="sort-suit-btn" class="action-btn">Trier par Couleur</button>
+                <button id="meld-btn" class="action-btn highlight">Poser / Valider</button>
+                <button id="finish-turn-btn" class="action-btn" disabled>Finir le tour (Jeter une carte)</button>
+            </div>
+            <div id="hand-container" class="hand">
+                <!-- Les cartes du joueur iront ici -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pour changement de tour (Mode Hotseat) -->
+    <div id="turn-modal" class="modal">
+        <div class="modal-content">
+            <h2>Changement de Joueur</h2>
+            <p>Passe l'écran à <span id="next-player-name">Joueur 2</span></p>
+            <button id="start-turn-btn">Commencer le tour</button>
+        </div>
+    </div>
+
+    <!-- Modal Règles -->
+    <div id="rules-modal" class="modal hidden">
+        <div class="modal-content rules-content">
+            <span class="close-btn">&times;</span>
+            <h2>Règles du Rami Tunisien</h2>
+            <ul>
+                <li><strong>But:</strong> Se débarrasser de toutes ses cartes.</li>
+                <li><strong>Début:</strong> 15 cartes pour le donneur, 14 pour l'autre.</li>
+                <li><strong>Tour:</strong> Piocher -> Poser (optionnel) -> Jeter une carte.</li>
+                <li><strong>Combinaisons:</strong>
+                    <ul>
+                        <li><em>Brelan:</em> 3 cartes de même valeur (ex: 7♥ 7♣ 7♠).</li>
+                        <li><em>Carré:</em> 4 cartes de même valeur.</li>
+                        <li><em>Suite (Tierce):</em> 3+ cartes consécutives de même couleur (ex: 4♦ 5♦ 6♦).</li>
+                    </ul>
+                </li>
+                <li>L'As compte pour 1 (A-2-3) ou 11 (D-R-A).</li>
+                <li>Le Joker remplace n'importe quelle carte.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

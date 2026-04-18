@@ -17,3 +17,8 @@ npm run build      # Build de production
 npm run typecheck  # Vérification des types
 npm run smoke      # Tests fumée
 ```
+
+## Mode de jeu
+
+- **Solo vs Bots** : 1 à 3 bots avec difficulté ajustable.
+- **Hotseat** : 2 à 4 joueurs sur le même appareil.

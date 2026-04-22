@@ -22,3 +22,10 @@ npm run smoke      # Tests fumée
 
 - **Solo vs Bots** : 1 à 3 bots avec difficulté ajustable.
 - **Hotseat** : 2 à 4 joueurs sur le même appareil.
+
+## Composants principaux
+
+- `Board` : disposition des combinaisons posées.
+- `Hand` : main du joueur avec tri par couleur ou valeur.
+- `BotArea` : affichage des adversaires bots.
+- `RoundRecapModal` : récapitulatif de manche avec scores.

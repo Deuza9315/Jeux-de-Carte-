@@ -36,3 +36,7 @@ npm run smoke      # Tests fumée
 - `lib/combinations.ts` : détection séquences et groupes.
 - `lib/validators.ts` : validation des coups.
 - `lib/ai.ts` : moteur de décision des bots.
+
+## Persistence
+
+Les statistiques et préférences sont stockées dans `localStorage` via `lib/persistence.ts`.

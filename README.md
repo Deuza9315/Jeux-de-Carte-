@@ -52,3 +52,10 @@ npm run smoke
 ```
 
 Lance les tests fumée définis dans `tests/smoke.ts` qui vérifient le bon fonctionnement de la logique de jeu.
+
+## Roadmap
+
+- [ ] Multijoueur en ligne
+- [ ] Tournois
+- [ ] Classement ELO
+- [ ] Customisation des cartes

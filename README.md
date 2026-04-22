@@ -29,3 +29,10 @@ npm run smoke      # Tests fumée
 - `Hand` : main du joueur avec tri par couleur ou valeur.
 - `BotArea` : affichage des adversaires bots.
 - `RoundRecapModal` : récapitulatif de manche avec scores.
+
+## Logique de jeu
+
+- `lib/game.ts` : machine à états principale.
+- `lib/combinations.ts` : détection séquences et groupes.
+- `lib/validators.ts` : validation des coups.
+- `lib/ai.ts` : moteur de décision des bots.

@@ -44,3 +44,11 @@ Les statistiques et préférences sont stockées dans `localStorage` via `lib/pe
 ## Système audio
 
 Géré par `SoundProvider` (React context) avec un pool d'instances `<audio>`. Les réglages (volume, mute) sont stockés via `lib/audioSettings.ts`.
+
+## Tests
+
+```bash
+npm run smoke
+```
+
+Lance les tests fumée définis dans `tests/smoke.ts` qui vérifient le bon fonctionnement de la logique de jeu.

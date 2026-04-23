@@ -63,3 +63,7 @@ Lance les tests fumée définis dans `tests/smoke.ts` qui vérifient le bon fonc
 ## Crédits
 
 Conception et développement : Deuza9315.
+
+## Licence
+
+Projet personnel - tous droits réservés.

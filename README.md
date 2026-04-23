@@ -59,3 +59,7 @@ Lance les tests fumée définis dans `tests/smoke.ts` qui vérifient le bon fonc
 - [ ] Tournois
 - [ ] Classement ELO
 - [ ] Customisation des cartes
+
+## Crédits
+
+Conception et développement : Deuza9315.

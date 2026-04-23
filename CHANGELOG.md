@@ -3,3 +3,8 @@
 ## [0.3.1] - 2026-04-23
 
 - Fichier de design `rami.pen`.
+
+## [0.3.0] - 2026-04-22
+
+- Tous les screenshots de référence.
+- Documentation README complète.

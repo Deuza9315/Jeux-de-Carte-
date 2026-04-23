@@ -8,3 +8,8 @@
 
 - Tous les screenshots de référence.
 - Documentation README complète.
+
+## [0.2.0] - 2026-04-17
+
+- Pages complètes (home, play, game, rules, profile, settings).
+- Effets sonores intégrés.

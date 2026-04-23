@@ -13,3 +13,9 @@
 
 - Pages complètes (home, play, game, rules, profile, settings).
 - Effets sonores intégrés.
+
+## [0.1.0] - 2026-03-30
+
+- Setup initial Next.js 14 + TypeScript.
+- Logique de jeu de base (combinaisons, validation, scoring).
+- Composants UI fondamentaux (Card, Hand, Board).

@@ -67,3 +67,10 @@ Conception et développement : Deuza9315.
 ## Licence
 
 Projet personnel - tous droits réservés.
+
+## Formatage
+
+```bash
+npm run format         # Formate le code
+npm run format:check   # Vérifie le formatage
+```

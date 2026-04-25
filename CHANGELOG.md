@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2] - 2026-04-24
+
+- Configuration Prettier.
+- Configuration EditorConfig.
+- Pin de la version Node.js.
+- Scripts de formatage.
+
 ## [0.3.1] - 2026-04-23
 
 - Fichier de design `rami.pen`.

@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.0] - 2026-04-25
+
+- Première version stable.
+- Documentation complète (README, CONTRIBUTING).
+- Configuration VS Code.
+
 ## [0.3.2] - 2026-04-24
 
 - Configuration Prettier.

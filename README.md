@@ -74,3 +74,7 @@ Projet personnel - tous droits réservés.
 npm run format         # Formate le code
 npm run format:check   # Vérifie le formatage
 ```
+
+---
+
+Version 1.0.0 - Avril 2026
